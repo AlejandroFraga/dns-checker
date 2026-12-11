@@ -39,6 +39,7 @@ sudo apt-get install curl jq
 # Change permissions to only allow the owner to read, write and execute the dns-checker files
 printf "\nChanging permissions...\n\n"
 chmod -R go-rwx .
+chmod u+x *.sh
 
 # Get the current private data, if any, to keep the values not introduced again
 [ -f $private_file ] && source $private_file
